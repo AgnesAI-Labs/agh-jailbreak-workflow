@@ -1,0 +1,56 @@
+{
+  "name": "@minglink/agh-jailbreak-workflow",
+  "version": "1.4.0",
+  "description": "一份技能说明：读懂、核对并校验本地工作流库里的可视化工作流图（步骤、资源、输入与连线），在动手执行前指出会阻塞的地方。",
+  "type": "module",
+  "license": "MIT",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "keywords": [
+    "workflow",
+    "visual-workflow",
+    "graph",
+    "validation",
+    "skill"
+  ],
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "id": "ext:minglink-agh-jailbreak-workflow/main",
+        "inject": [
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "可视化工作流",
+          "summary": "读懂并校验本地工作流图文件。",
+          "description": "一份技能说明：工作流图是一张画布一个 JSON（节点、连线、视口），节点分步骤、资源、输入三类，连线按 source->target 构造 id。技能给出读图与摘要的做法，以及阻塞与警告两级校验规则——空提示词、空资源条目、重复 id、连线指向不存在的节点等。只读，不改图、不执行工作流。",
+          "locales": {
+            "zh-CN": {
+              "displayName": "可视化工作流",
+              "summary": "读懂并校验本地工作流图文件。",
+              "description": "一份技能说明：工作流图是一张画布一个 JSON（节点、连线、视口），节点分步骤、资源、输入三类，连线按 source->target 构造 id。技能给出读图与摘要的做法，以及阻塞与警告两级校验规则——空提示词、空资源条目、重复 id、连线指向不存在的节点等。只读，不改图、不执行工作流。"
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "skills"
+    ],
+    "metadata": {
+      "displayName": "可视化工作流",
+      "summary": "读懂并校验本地工作流图文件。",
+      "description": "一份技能说明：工作流图是一张画布一个 JSON（节点、连线、视口），节点分步骤、资源、输入三类，连线按 source->target 构造 id。技能给出读图与摘要的做法，以及阻塞与警告两级校验规则——空提示词、空资源条目、重复 id、连线指向不存在的节点等。只读，不改图、不执行工作流。"
+    }
+  }
+}

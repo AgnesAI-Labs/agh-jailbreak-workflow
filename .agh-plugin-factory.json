@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "@minglink/agh-jailbreak-workflow",
+  "version": "1.4.0",
+  "canonicalId": "npm:@minglink/dsh-jailbreak-workflow@1.4.0",
+  "originRepo": "Minglink/dsh-jailbreak-workflow",
+  "sourceDigest": "sha256:e7ee424ba1520e7d30d9f4b9414f445aa09abee5e8cf978fe0b64eedb2000d7f",
+  "candidateDigest": "sha256:57efc4bd01bdb404a24c005f421da9e8ce238a5e3e56ca3e62861d02169892a2",
+  "updatedAt": "2026-12-18T04:41:49.876Z"
+}
